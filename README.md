@@ -2,6 +2,8 @@
 
 MovieIQ is my internship project on predicting whether a movie will be financially successful. A movie is labelled successful when its revenue is greater than its budget.
 
+**Live app:** https://movieiq-5k9c8w7odvk6crio8gq8sg.streamlit.app
+
 ## What I did
 
 - Explored a dataset of 2,000 movies
